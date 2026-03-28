@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "ImageUploadApp.Controllers.GalleryApiController",
+    "Method": "GetImages",
+    "RelativePath": "api/GalleryApi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ImageUploadApp.Controllers.GalleryApiController",
+    "Method": "Upload",
+    "RelativePath": "api/GalleryApi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ImageUploadApp.Controllers.GalleryApiController",
+    "Method": "GetImage",
+    "RelativePath": "api/GalleryApi/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

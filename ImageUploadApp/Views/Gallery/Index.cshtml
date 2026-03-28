@@ -1,0 +1,26 @@
+﻿@model List<ImageUploadApp.Models.Image>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome To Our Collection</h1>
+</div>
+
+<h2>Gallery</h2>
+
+@if (Model != null && Model.Any())
+{
+    <div class="row">
+        @foreach (var img in Model)
+        {
+            <div class="col-md-3">
+                <img src="@img.FilePath" width="100%" />
+            </div>
+        }
+    </div>
+}
+else
+{
+    <p>No images uploaded yet.</p>
+}
